@@ -21,7 +21,8 @@ def home():
 
 
 @app.route("/extract", methods=["POST"])
-@limiter.limit("5 per minute")
+@limiter.limit("5 per minute; 50 per hour")
+@limiter.shared_limit("60 per minute", scope="extraction")
 def extract():
     data = request.get_json(silent=True)
 
