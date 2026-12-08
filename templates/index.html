@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+    <meta name="description"
+          content="Free Twitter and X video downloader.">
+    <title>XGrab - Twitter Video Downloader</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header>
+        <a class="logo" href="/">↓ XGrab</a>
+        <button id="theme" class="secondary"
+                aria-label="Toggle theme">☀</button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <span class="tag">FREE VIDEO DOWNLOADER</span>
+            <h1>Twitter Video Downloader</h1>
+            <p>Extract your favorite Twitter/X videos
+               in high quality.</p>
+        </section>
+
+        <section class="extractor">
+            <form id="extract-form">
+                <div class="input-group">
+                    <input type="url" id="url"
+                           aria-label="Twitter video URL"
+                           placeholder="Paste Twitter/X video URL"
+                           required>
+                    <button type="button" id="paste"
+                            class="secondary">Paste</button>
+                </div>
+
+                <button type="submit" id="extract">
+                    Extract Video
+                </button>
+            </form>
+
+            <div class="features">
+                <span>✓ Free</span>
+                <span>✓ No signup</span>
+                <span>✓ HD quality</span>
+            </div>
+
+            <p id="status" role="status"></p>
+            <section id="result" hidden></section>
+        </section>
+
+        <section class="instructions">
+            <h2>How to download</h2>
+            <div class="steps">
+                <article>
+                    <span>01</span>
+                    <h3>Copy</h3>
+                    <p>Copy the Twitter/X post link.</p>
+                </article>
+                <article>
+                    <span>02</span>
+                    <h3>Paste</h3>
+                    <p>Paste the link and extract.</p>
+                </article>
+                <article>
+                    <span>03</span>
+                    <h3>Save</h3>
+                    <p>Choose your video quality.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>XGrab — Independent video extraction tool.</p>
+        <p>Only download content you have permission to save.
+           Not affiliated with X or Twitter.</p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
